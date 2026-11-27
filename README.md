@@ -1,8 +1,9 @@
 # openflexo-gina — GINA technology adapter
 
-**Status:** Deprecated <!-- Active · Frozen · POC · Deprecated · Retired: same as TA-CATALOG.md -->
+**Status:** Retired <!-- same as TA-CATALOG.md --> — removed from the platform in 3.0 (2026-11-27). The user interface of a VirtualModel is now a `.fib` /
+`.inspector` stored in its `.fml` directory; this repository is kept for the 2.99 branches.
 
-Lets a VirtualModel federate a GINA user interface component (.fib). Deprecated: it is removed once its last consumers are ported to the container-based user interfaces.
+Let a VirtualModel federate a GINA user interface component (.fib), up to 2.99.
 
 | | |
 |---|---|
